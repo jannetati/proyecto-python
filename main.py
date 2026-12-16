@@ -1,6 +1,6 @@
 # main.py - Punto de entrada del sistema
 print("=== SEMAFA - Sistema de Gestión de Software ===")
-print("Versión 1.0 - Inicializada correctamente")
+print("Versión 1.2 - Con Login")
 
 def mostrar_menu():
     print("1. Iniciar Sesión")
